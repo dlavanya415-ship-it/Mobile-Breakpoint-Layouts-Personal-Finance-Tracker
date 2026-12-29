@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Ledger — Personal Finance Tracker",
+  "description": "Mobile-first Personal Finance Tracker with progressive 320px/640px/1024px breakpoint layouts, touch-safe hover states, validated env config, and deterministic 75,000-record ledger engine with live timing-budget readouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
